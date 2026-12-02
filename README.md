@@ -13,7 +13,7 @@
 ## 🏆 GitHub Trophies
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?bereket94=ryo-ma&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+<img src="https://img.shields.io/badge/Trophies-Paused%20(Self--Host%20Option)-22272E?style=for-the-badge&logo=github" />
 </div>
 ## 🏆 GitHub Highlights
 
