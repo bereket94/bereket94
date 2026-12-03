@@ -3,6 +3,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B,+I'm+Bereket+Asfaw;Computer+Science+Student+%F0%9F%8E%93;Full+Stack+Developer+%F0%9F%92%BB;System+Administration+Enthusiast+%E2%9A%99%EF%B8%8F;Future+Penetration+Tester+%F0%9F%94%90;Building,+Learning,+And+Growing+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 **Full Stack Developer | System Administration | Cybersecurity Enthusiast**
+**https://www.bekidigitalsolutions.pro.et**
 
 🌍 Ethiopia 🇪🇹
 
