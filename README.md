@@ -1,67 +1,59 @@
-<div align="center">
+ <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B,+I'm+Bereket+Asfaw;Computer+Science+Student+%F0%9F%8E%93;Full+Stack+Developer+%F0%9F%92%BB;System+Administration+Enthusiast+%E2%9A%99%EF%B8%8F;Future+Penetration+Tester+%F0%9F%94%90;Building,+Learning,+And+Growing+%F0%9F%9A%80)](https://git.io/typing-svg)
+<img src="./assets/beki-emblem.webp" width="155" alt="Beki Digital Solutions Logo" />
 
-**Full Stack Developer | System Administration | Cybersecurity Enthusiast**
+# Beki Digital Solutions
 
+**Digital Solutions | Web Development | Business Applications**
 
-**https://www.bekidigitalsolutions.pro.et**
-
-🌍 Ethiopia 🇪🇹
-
-</div>
+[![Website](https://img.shields.io/badge/Visit-Official_Website-DAA520?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.bekidigitalsolutions.pro.et)
 
 ---
 
-## 🏆 GitHub Trophies
-<div align="center">
-</div>
-## 🏆 GitHub Highlights
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Bereket+Asfaw;Computer+Science+Student+%F0%9F%8E%93;Full+Stack+Developer+in+Progress+%F0%9F%92%BB;System+Administration+Enthusiast+%E2%9A%99%EF%B8%8F;Cybersecurity+Learner+%F0%9F%94%90;Building+Real+World+Solutions+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-<div align="center">
+**Full Stack Development | System Administration | Cybersecurity**
 
-<img src="https://img.shields.io/github/followers/bereket94?style=for-the-badge&logo=github&label=Followers" />
-<img src="https://img.shields.io/badge/Repositories-27-00D9FF?style=for-the-badge&logo=github" />
-<img src="https://img.shields.io/badge/Focus-Full%20Stack%20%7C%20SysAdmin%20%7C%20Pentesting-0A66C2?style=for-the-badge" />
+📍 Ethiopia 🇪🇹
 
 </div>
-
----
 
 ---
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Bereket Asfaw**, a 4th-year Computer Science student at **Wolkite University, Ethiopia**.
+Hello! I'm **Bereket Asfaw**, a fourth-year Computer Science student at **Wolkite University, Ethiopia**.
 
-I'm passionate about building practical software solutions, managing computer systems, understanding networks, and exploring cybersecurity.
+I'm focused on building practical software solutions, developing web applications, understanding computer infrastructure, and exploring cybersecurity.
 
-I enjoy learning how things work behind the scenes, from developing web applications to configuring servers, managing networks, and securing systems.
+I enjoy learning by building real projects, experimenting with technologies, and solving practical technical problems.
 
-- 🎓 4th-Year Computer Science Student at Wolkite University.
-- 💻 Interested in Full Stack Web Development and Mobile Application Development.
-- ⚙️ Learning System Administration with Windows Server, Linux, Active Directory, DNS, and DHCP.
-- 🔐 Exploring Cybersecurity, Ethical Hacking, Vulnerability Assessment, and Penetration Testing.
-- 🌐 Interested in Networking, Infrastructure Management, and IT Security.
-- 🐍 Practicing Python for automation, system administration, and security-related tasks.
-- 🚀 Building real-world projects and improving my practical technical skills.
-- 📚 Always learning, experimenting, and challenging myself.
+- 🎓 Fourth-year Computer Science student at Wolkite University.
+- 💻 Developing skills in Full Stack Web Development.
+- 🌐 Building websites and web applications.
+- ⚙️ Practicing System Administration using Windows Server and Linux.
+- 🔐 Exploring Cybersecurity, Ethical Hacking, and Vulnerability Assessment.
+- 🐍 Learning Python for automation and system administration.
+- 🗄️ Working with databases and backend technologies.
+- 🚀 Founder of **Beki Digital Solutions**.
 
-**My Goal:** To become a skilled Full Stack Developer, System Administrator, and professional Penetration Tester.
+**My long-term goal:** Become a skilled software developer and system administrator, grow into professional cybersecurity, and build technology-driven businesses.
 
 ---
 
-## 🎯 My Technical Interests
+## 🎯 Technical Interests
 
-| Area | Focus |
+| Area | Technologies & Focus |
 |---|---|
-| 💻 Web Development | Frontend, Backend, Full Stack |
-| 📱 Mobile Development | React Native, Expo |
-| ⚙️ System Administration | Windows Server, Linux, Active Directory |
-| 🌐 Networking | TCP/IP, DNS, DHCP, Network Configuration |
-| 🔐 Cybersecurity | Ethical Hacking, Vulnerability Assessment, Pentesting |
-| 🐍 Programming | Python, JavaScript, Java |
-| 🗄️ Databases | MongoDB, MySQL |
+| Web Development | HTML, CSS, JavaScript, React |
+| Backend Development | Node.js, Express.js, REST APIs |
+| Mobile Development | React Native, Expo |
+| Programming | Python, Java, JavaScript |
+| Databases | MongoDB, MySQL |
+| System Administration | Windows Server, Linux, Active Directory |
+| Networking | TCP/IP, DNS, DHCP, IP Configuration |
+| Cybersecurity | Linux, Kali Linux, Ethical Hacking Fundamentals |
+| Automation | Python, Bash, PowerShell |
 
 ---
 
@@ -76,13 +68,13 @@ I enjoy learning how things work behind the scenes, from developing web applicat
 ### Web & Mobile Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,expo" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql" />
 </p>
 
-### System Administration & Cybersecurity
+### Operating Systems & Administration
 
 <p>
-<img src="https://skillicons.dev/icons?i=linux,bash,powershell,windows,kali" />
+<img src="https://skillicons.dev/icons?i=linux,bash,powershell" />
 </p>
 
 ### Development Tools
@@ -95,16 +87,37 @@ I enjoy learning how things work behind the scenes, from developing web applicat
 
 ## 🚀 Projects & Practical Experience
 
-Some of the projects and practical areas I'm working on:
+### 🌐 Beki Digital Solutions
 
-- 🌐 **Personal Portfolio Website** – Showcasing my skills, projects, and development journey.
-- 🗳️ **Student Union Election Management System** – A secure web-based university election management project.
-- 📡 **Campus Wireless Notice Board** – Exploring mobile applications and wireless communication.
-- 🖥️ **System Administration Labs** – Practicing Windows Server, Active Directory, DNS, DHCP, and network configuration using VirtualBox.
-- 📂 **USB Transfer Pro** – A project focused on transferring and managing files through USB devices.
-- 💻 **MERN Applications** – Building full-stack applications using MongoDB, Express, React, and Node.js.
+<img src="./assets/beki-emblem.webp" width="90" alt="Beki Digital Solutions" />
 
-Check out my repositories for more projects and experiments.
+My digital services business focused on website development, business web applications, and digital solutions for growing businesses.
+
+**Website:** https://www.bekidigitalsolutions.pro.et
+
+### 🗳️ Student Union Election Management System (SUEMS)
+
+A university project focused on developing a web-based system for managing student union elections.
+
+### 📡 Campus Wireless Notice Board
+
+A mobile application project exploring campus communication and wireless information sharing.
+
+### 🖥️ USB Transfer Pro
+
+A desktop-oriented file transfer project designed to simplify transferring and managing files through USB devices.
+
+### 💻 MERN Applications
+
+Practical full-stack development using MongoDB, Express.js, React, and Node.js.
+
+### ⚙️ System Administration Labs
+
+Hands-on practice with Windows Server, Active Directory, DNS, DHCP, network configuration, and VirtualBox.
+
+### 🎨 Personal Portfolio & Brand Identity
+
+Building my personal developer portfolio and professional digital identity.
 
 ---
 
@@ -117,12 +130,10 @@ Check out my repositories for more projects and experiments.
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=bereket94&theme=react-dark" width="100%" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bereket94&theme=github_dark" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bereket94&theme=github_dark" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bereket94&theme=github_dark" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bereket94&theme=github_dark&utcOffset=3" />
 
-<img src="https://streak-stats.demolab.com/?user=bereket94&theme=dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+<img src="https://streak-stats.demolab.com/?user=bereket94&theme=dark&hide_border=true" />
 
 </div>
 
@@ -132,25 +143,17 @@ Check out my repositories for more projects and experiments.
 
 <div align="center">
 
-<a href="https://linkedin.com/in/bereketasfaw" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bereketasfaw)
 
-<a href="https://instagram.com/bek94asfaw" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/bek94asfaw)
 
-<a href="https://t.me/bereket_94_asfaw" target="_blank">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-</a>
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/bereket_94_asfaw)
 
-<a href="mailto:bereketasfaw94@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bereketasfaw94@gmail.com)
 
-<a href="https://bereket94.github.io/PORTIFOLIO/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
+[![Personal Portfolio](https://img.shields.io/badge/Personal_Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://bereket94.github.io/PORTIFOLIO/)
+
+[![Beki Digital Solutions](https://img.shields.io/badge/Beki_Digital_Solutions-DAA520?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.bekidigitalsolutions.pro.et)
 
 </div>
 
@@ -168,12 +171,10 @@ Check out my repositories for more projects and experiments.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bereket94/bereket94/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-
 ### 💡 "Learn continuously. Build consistently. Secure everything."
 
 **Thanks for visiting my GitHub profile!**
 
-⭐ Feel free to explore my repositories and connect with me.
+⭐ Explore my repositories and follow my journey.
 
 </div>
